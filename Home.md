@@ -11,4 +11,5 @@ The objectives of the MAP Committee are :
 
 The committee meets quarterly, and anyone is welcome to fuel the open repository with comments, thoughts, ideas, contribution proposals, etc.
 
+
 [Minutes MAP Open source product committee #2 10-09-2020](https://github.com/SubstraFoundation/substra-documentation/wiki/Minutes---MAP---Open-source-product-committee-%232---10-09-2020)
