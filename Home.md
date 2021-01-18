@@ -3,7 +3,7 @@
 
 ## MAP Open source product committee
 
-The objectives of the MAP Committee are :
+The objectives of the MAP Committee are:
 
 * Identify and collect features and requests for features as they arise.
 * Ensure that these features are well expressed and understood by the community.
