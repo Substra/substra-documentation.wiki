@@ -2,15 +2,15 @@ Thank you to everybody for joining the session and sharing your thoughts and res
 
 # Participants
 
-Cédric Meurée (AiVision)
-Céline Jacques (Apricity)
-Chris-Alexandre Pena (Apricity)
-Jérôme Chambost (Apricity)
-Clément Mayer (Substra Foundation)
-Eric Boniface (Substra Foundation)
-Nathanaël Cretin (Substra Foundation)
-Camille Marini (Owkin / Substra Foundation)
-Romain Goussault (Owkin / Substra Foundation)
+* Cédric Meurée (AiVision)
+* Céline Jacques (Apricity)
+* Chris-Alexandre Pena (Apricity)
+* Jérôme Chambost (Apricity)
+* Clément Mayer (Substra Foundation)
+* Eric Boniface (Substra Foundation)
+* Nathanaël Cretin (Substra Foundation)
+* Camille Marini (Owkin / Substra Foundation)
+* Romain Goussault (Owkin / Substra Foundation)
 
 # Minutes
 
