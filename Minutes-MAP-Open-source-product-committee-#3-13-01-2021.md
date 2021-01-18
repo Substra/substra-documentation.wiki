@@ -53,6 +53,7 @@ Action Jérôme: list the interesting information to be provided
 A cheat sheet will be set up per version (because of the difficulty to manage versioning in the doc).
 * Cheat Sheet VM Server: https://doc.substra.ai/setup/cheatsheet_vm.html
 * Cheat sheet CLI: https://doc.substra.ai/cheatsheet_cli.html 
+
 On the clarification of permissions, an issue has been created on the subject and will be dealt with. 
 A small mixed working group will be set up so that at each release of Substra there will be an update of the doc + version compatibility test.
 
