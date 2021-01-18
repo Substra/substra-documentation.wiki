@@ -13,4 +13,5 @@ The committee meets quarterly, and anyone is welcome to fuel the open repository
 
 ### Meeting minutes: 
 
-[Minutes MAP Open source product committee #2 10-09-2020](https://github.com/SubstraFoundation/substra-documentation/wiki/Minutes---MAP---Open-source-product-committee-%232---10-09-2020)
+* [Minutes MAP Open source product committee #2 10-09-2020](https://github.com/SubstraFoundation/substra-documentation/wiki/Minutes---MAP---Open-source-product-committee-%232---10-09-2020)
+* [Minutes MAP Open source product committee #3 13-01-2021](https://github.com/SubstraFoundation/substra-documentation/wiki/Minutes-MAP-Open-source-product-committee-%233-13-01-2021)
